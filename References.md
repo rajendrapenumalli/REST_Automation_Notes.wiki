@@ -10,3 +10,10 @@
 9. Jmeter
 10. WADL
 11. Swagger Code Gen: https://swagger.io/tools/swagger-codegen/
+
+### Importent Keywords:
+1. Http Status Codes
+2. Http Verbs
+3. Request Contents
+4. Response Contents
+
