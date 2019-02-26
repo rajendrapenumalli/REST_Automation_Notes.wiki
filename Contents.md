@@ -38,4 +38,5 @@
 1. Code Coverage
 1. Swagger -Rest Documentation
 1. SLA
+1. URL Encoding
 1. Common API Defects and Issues
