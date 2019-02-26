@@ -79,4 +79,6 @@
 1. Common API Defects and Issues
 1. Advantages
     1. Headless Mode Automation(Best Fit CI)
+1. Web Service Vitulisation/Mocking
+    1. http://www.mock-server.com/
 1. Best Practices
