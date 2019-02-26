@@ -19,11 +19,19 @@
 1. Swagger Code Gen: https://swagger.io/tools/swagger-codegen
 
 ### Important REST Concepts:
+1. REST Definition
+1. Objectives of API Testing
+    1. Functionality
+    1. Reliability
+    1. Performance
+    1. Security.
 1. Challenges in API Automation
 1. Http Status Codes
     1. Valid Status Codes
     1. Invalid Status Codes
 1. Http Verbs
+    1. Safe HTTP Methods
+    1. Idempotence    
 1. Request Contents
 1. Response Contents
 1. REST Endpoints
@@ -41,5 +49,8 @@
 1. SLA
 1. URL Encoding
 1. API Load Testing
-1. API 
+1. API Security Testing
+1. API Governance
+    1. API Tokens
+    1. API Throttling
 1. Common API Defects and Issues
