@@ -26,6 +26,11 @@
 1. Swagger Code Gen: https://swagger.io/tools/swagger-codegen
 
 ### Important REST Concepts:
+1. API- Businness Contract
+1. TYpes of API's from Business Point of View:
+    1. B2B 
+    1. B2C
+    1. C2C
 1. REST Definition
 1. Objectives of API Testing
     1. Functionality
@@ -64,7 +69,7 @@
     1. CRUD Operations    
 1. Request Contents
 1. Response Contents
-    1. Assertions
+    1. Assertions (to validate businness contract)
 1. Correlation
 1. REST Endpoints
 1. Http Headers(Meta Data Of Rest Content)
