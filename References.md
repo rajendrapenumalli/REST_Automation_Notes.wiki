@@ -13,11 +13,18 @@
 
 ### Importent Keywords:
 1. Http Status Codes
-2. Http Verbs
-3. Request Contents
-4. Response Contents
-5. Code Coverage
-6. REST End Points
-7. Http Headers
+1. Http Verbs
+1. Request Contents
+1. Response Contents
+1. REST End Points
+1. Http Headers
+1. Response Schema
+1. JSON
+1. XML
+1. JSON Path
+1. XPATH
+1. JSON Parsing
+1. XML Parsing
+1. Code Coverage
 
 
