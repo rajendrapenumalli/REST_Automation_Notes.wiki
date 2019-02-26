@@ -34,6 +34,10 @@
     1. Call Sequencing
     1. Parameter Selection
     1. Parameter Combination
+1. API Test Design Techniques
+    1. ECP
+    1. EVA
+    1. Decission Table
 1. Http Status Codes
     1. Valid Status Codes
     1. Invalid Status Codes
