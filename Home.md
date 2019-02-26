@@ -5,6 +5,8 @@
 1. RESTAssured
 1. Karate Framework
 1. Jmeter
+1. cURL
+1. HTTPie
 
 ### Documentation 
 1. Swagger
