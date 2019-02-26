@@ -67,6 +67,8 @@
 1. URL Encoding
 1. API Load Testing
 1. API Security Testing
+    1. Authentication
+    1. Authorisation
     1. https://apisecurity.io/
     1. No Token or Any Sensitive information URL's
 1. API Governance
