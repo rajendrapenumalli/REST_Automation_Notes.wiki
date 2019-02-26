@@ -72,6 +72,7 @@
     1. Authorisation
     1. https://apisecurity.io/
     1. https://apisecurity.io/tools/audit/
+    1. OWASP ZAP API Secanning
     1. No Token or Any Sensitive information URL's
 1. API Governance
     1. API Tokens
