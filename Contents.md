@@ -97,6 +97,7 @@
     1. Headless Mode Automation(Best Fit CI)
 1. Web Service Vitulisation/Mocking
     1. http://www.mock-server.com/
+1. API Gateways
 1. Best Practices
     1. https://dzone.com/articles/api-testing-best-practices
 1. Beware Of False Positives and False Negatives
