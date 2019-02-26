@@ -39,6 +39,12 @@
     1. ECP
     1. EVA
     1. Decission Table
+1. API Test Layers
+    1. Isolated API Testing (By Mocking It's Dependencies if Any)
+    1. Integration Testing
+    1. System Testing
+    1. Security Testing
+    1. Load & Performance Testing
 1. Http Status Codes
     1. Valid Status Codes
     1. Invalid Status Codes
