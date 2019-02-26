@@ -94,6 +94,9 @@
     1. API Tokens
     1. API Throttling
 1. Common API Defects and Issues
+    1. Parameter Validation Errors
+    1. Documentation Erros
+    1. Other standard errors on expectations like < SLA
 1. Advantages
     1. Headless Mode Automation(Best Fit CI)
 1. Web Service Vitulisation/Mocking
