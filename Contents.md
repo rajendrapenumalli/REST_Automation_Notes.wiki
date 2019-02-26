@@ -33,6 +33,7 @@
     1. Performance
         1. Objective: Runtime error detection - Monitoring an application the execution of automated or manual tests to expose problems such as race conditions, exceptions, and resource leaks.  
     1. Security.
+    1. Monitoring
 1. Challenges in API Automation
     1. Call Sequencing
     1. Parameter Selection
