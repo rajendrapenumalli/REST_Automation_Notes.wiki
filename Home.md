@@ -1,1 +1,39 @@
-Welcome to the REST_Automation_Notes wiki!
+### Tools
+1. SOAPUI
+1. REST API
+1. POST MAN
+1. RESTAssured
+1. Karate Framework
+1. Jmeter
+
+### Documentation 
+1. Swagger
+
+### Web Application Description Language
+1. WADL
+
+### Stub Generation
+1. Swagger Code Gen: https://swagger.io/tools/swagger-codegen
+
+### Importent REST Concepts:
+1. Challenges in API Automation
+1. Http Status Codes
+    1. Valid Status Codes
+    1. Invalid Status Codes
+1. Http Verbs
+1. Request Contents
+1. Response Contents
+1. REST End Points
+1. Http Headers
+    1. Content Negotiation Headers
+1. Response Schema
+1. JSON
+1. XML
+1. JSON Path
+1. XPATH
+1. JSON Parsing
+1. XML Parsing
+1. Code Coverage
+1. Swagger -Rest Documentation
+1. SLA
+1. Common API Defects and Issues
