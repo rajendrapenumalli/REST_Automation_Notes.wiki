@@ -7,6 +7,7 @@
 1. RESTAssured
 1. cURL
 1. HTTPie
+1. Apache HTTP Client
  
 ### Documentation 
 1. Swagger/OAS
