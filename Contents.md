@@ -39,6 +39,7 @@
     1. ECP
     1. EVA
     1. Decission Table
+    1. Fuzzing
 1. API Test Layers
     1. Isolated API Testing (By Mocking It's Dependencies if Any)
     1. Integration Testing
