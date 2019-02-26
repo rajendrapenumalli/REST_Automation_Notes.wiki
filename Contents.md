@@ -8,6 +8,7 @@
 1. cURL
 1. HTTPie
 1. Apache HTTP Client
+1. hippie-swagger(nodejs): https://github.com/CacheControl/hippie-swagger
  
 ### Documentation 
 1. Swagger/OAS
