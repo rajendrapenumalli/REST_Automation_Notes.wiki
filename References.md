@@ -18,5 +18,6 @@
 4. Response Contents
 5. Code Coverage
 6. REST End Points
-7. 
+7. Http Headers
+
 
