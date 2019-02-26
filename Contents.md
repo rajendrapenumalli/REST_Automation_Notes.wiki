@@ -54,9 +54,11 @@
     1. Content Negotiation Headers
 1. Response Schema
 1. JSON
+    1. JSON Pretty Print
     1. JSON Path
     1. JSON Parsing
 1. XML
+    1. XML Pretty Print
     1. XPATH
     1. XML Parsing  
 1. Test Coverage
