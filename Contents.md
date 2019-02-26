@@ -35,7 +35,7 @@
 1. Request Contents
 1. Response Contents
 1. REST Endpoints
-1. Http Headers
+1. Http Headers(Meta Data Of Rest Content)
     1. Content Negotiation Headers
 1. Response Schema
 1. JSON
