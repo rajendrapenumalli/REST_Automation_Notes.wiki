@@ -17,7 +17,7 @@
 ### Stub Generation
 1. Swagger Code Gen: https://swagger.io/tools/swagger-codegen
 
-### Importent REST Concepts:
+### Important REST Concepts:
 1. Challenges in API Automation
 1. Http Status Codes
     1. Valid Status Codes
