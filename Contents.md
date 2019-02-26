@@ -42,6 +42,9 @@
     1. Fuzzing
 1. API Test - Problem Detection Test Points
     1. Response
+        1. Response code
+        1. Response body Content
+        1. Response Body Headers
     1. API Logs
 1. API Test Layers
     1. Isolated API Testing (By Mocking It's Dependencies if Any)
