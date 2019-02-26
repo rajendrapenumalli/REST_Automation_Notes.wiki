@@ -28,9 +28,9 @@
 ### Important REST Concepts:
 1. API- Businness Contract
 1. TYpes of API's from Business Point of View:
-    1. B2B 
-    1. B2C
-    1. C2C
+    1. B2B API Aggregation
+    1. B2C API Integration
+    1. C2C API Integration
 1. REST Definition
 1. Objectives of API Testing
     1. Functionality
