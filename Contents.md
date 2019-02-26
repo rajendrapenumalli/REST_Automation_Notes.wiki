@@ -32,6 +32,7 @@
     1. B2C API Integration
     1. C2C API Integration
 1. REST Definition
+1. API Test Mgt
 1. Objectives of API Testing
     1. Functionality
     1. Reliability
