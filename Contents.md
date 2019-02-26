@@ -29,6 +29,7 @@
     1. Functionality
     1. Reliability
     1. Performance
+        1. Objective: Runtime error detection - Monitoring an application the execution of automated or manual tests to expose problems such as race conditions, exceptions, and resource leaks.  
     1. Security.
 1. Challenges in API Automation
     1. Call Sequencing
@@ -39,6 +40,9 @@
     1. EVA
     1. Decission Table
     1. Fuzzing
+1. API Test - Problem Detection Test Points
+    1. Response
+    1. API Logs
 1. API Test Layers
     1. Isolated API Testing (By Mocking It's Dependencies if Any)
     1. Integration Testing
@@ -89,3 +93,4 @@
 1. Web Service Vitulisation/Mocking
     1. http://www.mock-server.com/
 1. Best Practices
+1. Beware Of False Positives and False Negatives
