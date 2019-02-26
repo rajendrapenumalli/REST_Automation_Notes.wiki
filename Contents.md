@@ -112,5 +112,10 @@
 1. Best Practices
     1. https://dzone.com/articles/api-testing-best-practices
 1. Beware Of False Positives and False Negatives
+
 ### References
-### https://dzone.com/articles/68-stops-in-a-comprehensive-api-strategy-transit-m
+    1. https://dzone.com/articles/68-stops-in-a-comprehensive-api-strategy-transit-m
+    1. https://dzone.com/articles/top-free-api-testing-tools-genuine-reviews
+
+### Books
+    1. Automating and Testing a REST API by Alan Richardson : A Case Study in API testing using: Java, REST Assured, Postman, Tracks, cURL and HTTP Proxies
