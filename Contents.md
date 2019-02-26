@@ -15,6 +15,11 @@
 ### Web Application Description Language
 1. WADL
 
+### Scripting Languages
+1. Java
+1. Groovy
+1. Bash
+
 ### Stub Generation
 1. Swagger Code Gen: https://swagger.io/tools/swagger-codegen
 
