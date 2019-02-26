@@ -99,6 +99,7 @@
     1. Other standard errors on expectations like < SLA
 1. Advantages
     1. Headless Mode Automation(Best Fit CI)
+    1. Speed Super Fast Testing
 1. Web Service Vitulisation/Mocking
     1. http://www.mock-server.com/
 1. API Gateways
