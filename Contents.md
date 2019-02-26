@@ -35,7 +35,7 @@
 1. XPATH
 1. JSON Parsing
 1. XML Parsing
-1. Code Coverage
+1. Test Coverage
 1. Swagger -Rest Documentation
 1. SLA
 1. URL Encoding
