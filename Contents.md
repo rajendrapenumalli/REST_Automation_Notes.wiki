@@ -102,6 +102,7 @@
     1. Parameter Validation Errors
     1. Documentation Erros
     1. Other standard errors on expectations like < SLA
+    1. Test Errors (Huge Payload or Huge Download)
 1. Advantages
     1. Headless Mode Automation(Best Fit CI)
     1. Speed Super Fast Testing
@@ -111,3 +112,5 @@
 1. Best Practices
     1. https://dzone.com/articles/api-testing-best-practices
 1. Beware Of False Positives and False Negatives
+### References
+### https://dzone.com/articles/68-stops-in-a-comprehensive-api-strategy-transit-m
