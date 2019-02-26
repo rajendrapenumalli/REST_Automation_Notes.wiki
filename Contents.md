@@ -38,6 +38,8 @@
     1. CRUD Operations    
 1. Request Contents
 1. Response Contents
+    1. Assertions
+1. Correlation
 1. REST Endpoints
 1. Http Headers(Meta Data Of Rest Content)
     1. Content Negotiation Headers
