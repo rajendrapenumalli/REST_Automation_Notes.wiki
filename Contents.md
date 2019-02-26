@@ -66,4 +66,6 @@
     1. API Tokens
     1. API Throttling
 1. Common API Defects and Issues
+1. Advantages
+    1. Headless Mode Automation(Best Fit CI)
 1. Best Practices
