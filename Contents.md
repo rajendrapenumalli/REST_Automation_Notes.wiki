@@ -26,12 +26,16 @@
     1. Performance
     1. Security.
 1. Challenges in API Automation
+    1. Call Sequencing
+    1. Parameter Selection
+    1. Parameter Combination
 1. Http Status Codes
     1. Valid Status Codes
     1. Invalid Status Codes
 1. Http Verbs
     1. Safe HTTP Methods
-    1. Idempotence    
+    1. Idempotence
+    1. CRUD Operations    
 1. Request Contents
 1. Response Contents
 1. REST Endpoints
