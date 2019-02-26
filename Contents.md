@@ -9,7 +9,8 @@
 1. HTTPie
 
 ### Documentation 
-1. Swagger
+1. Swagger/OAS
+1. RAML
 
 ### Web Application Description Language
 1. WADL
@@ -25,18 +26,20 @@
 1. Http Verbs
 1. Request Contents
 1. Response Contents
-1. REST End Points
+1. REST Endpoints
 1. Http Headers
     1. Content Negotiation Headers
 1. Response Schema
 1. JSON
+    1. JSON Path
+    1. JSON Parsing
 1. XML
-1. JSON Path
-1. XPATH
-1. JSON Parsing
-1. XML Parsing
+    1. XPATH
+    1. XML Parsing  
 1. Test Coverage
 1. Swagger -Rest Documentation
 1. SLA
 1. URL Encoding
+1. API Load Testing
+1. API 
 1. Common API Defects and Issues
