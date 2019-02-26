@@ -7,7 +7,8 @@
 1. Jmeter
 1. cURL
 1. HTTPie
-
+1. Katalon Studio
+ 
 ### Documentation 
 1. Swagger/OAS
 1. RAML
